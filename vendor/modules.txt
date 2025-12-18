@@ -1052,7 +1052,7 @@ github.com/sijms/go-ora/v2/trace
 # github.com/simonnilsson/ask v0.4.0
 ## explicit; go 1.17
 github.com/simonnilsson/ask
-# github.com/sirupsen/logrus v1.9.0
+# github.com/sirupsen/logrus v1.9.1
 ## explicit; go 1.13
 github.com/sirupsen/logrus
 # github.com/spaolacci/murmur3 v1.1.0
